@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "hr-onboarding-builder-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hrOnboardingBuilder/HrOnboardingBuilderWebPart.js",
+          "manifest": "./src/webparts/hrOnboardingBuilder/HrOnboardingBuilderWebPart.manifest.json"
+        }
+      ]
+    },
+    "hr-compliance-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hrComplianceDashboard/HrComplianceDashboardWebPart.js",
+          "manifest": "./src/webparts/hrComplianceDashboard/HrComplianceDashboardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HrOnboardingBuilderWebPartStrings": "lib/webparts/hrOnboardingBuilder/loc/{locale}.js",
+    "HrComplianceDashboardWebPartStrings": "lib/webparts/hrComplianceDashboard/loc/{locale}.js"
+  }
+}

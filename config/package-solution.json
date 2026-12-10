@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "au-hr-esign-spfx-client-side-solution",
+    "id": "d3ddf91e-60b5-4bbc-b1e7-7695741ba458",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "au-hr-esign-spfx description"
+      },
+      "longDescription": {
+        "default": "au-hr-esign-spfx description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "au-hr-esign-spfx Feature",
+        "description": "The feature that activates elements of the au-hr-esign-spfx solution.",
+        "id": "5fd17010-b5ab-482e-bc6d-e8d1f69dbbda",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/au-hr-esign-spfx.sppkg"
+  }
+}

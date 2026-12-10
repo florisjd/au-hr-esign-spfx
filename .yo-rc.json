@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "au-hr-esign-spfx",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "HrComplianceDashboard",
+    "componentDescription": "Australian Fair Work Compliance, Milestone Alerts, Licence Expiry & 7-Year Retention Dashboard",
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "24.20.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "au-hr-esign-spfx",
+    "libraryId": "d3ddf91e-60b5-4bbc-b1e7-7695741ba458",
+    "solutionShortDescription": "au-hr-esign-spfx description"
+  }
+}

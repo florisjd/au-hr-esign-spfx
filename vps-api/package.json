@@ -1,0 +1,23 @@
+{
+  "name": "au-hr-legal-sync-api",
+  "version": "1.0.0",
+  "description": "VPS proxy and automated sync service for Australian Fair Work MAPD API, ABR ABN Lookup, and official Fair Work / ATO onboarding PDFs.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
